@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guided Form Filler - Papyr</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepInk: '#1A2B3C',
+                        papyrusTeal: '#2A9D8F',
+                        cloudGrey: '#F8F9FA',
+                        amberAlert: '#F4A261',
+                        greenSeal: '#2D6A4F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'papyr': '12px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class=\"text-deepInk\">
+    <!-- Top Bar -->
+    <nav class=\"bg-white border-b border-gray-200 px-8 py-4 flex justify-between items-center\">
+        <div class=\"flex items-center space-x-4\">
+            <a href=\"dashboard.html\" class=\"text-gray-400 hover:text-deepInk transition\">
+                <svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M6 18L18 6M6 6l12 12\"></path></svg>
+            </a>
+            <div class=\"h-6 w-px bg-gray-200\"></div>
+            <div>
+                <h2 class=\"font-bold text-sm uppercase tracking-wider\">TM.7 Extension of Stay</h2>
+                <p class=\"text-xs text-gray-500\">Thailand Immigration</p>
+            </div>
+        </div>
+        <div class=\"flex items-center space-x-6\">
+            <div class=\"hidden md:flex items-center space-x-2\">
+                <span class=\"text-xs font-bold text-gray-400 uppercase tracking-widest\">Progress</span>
+                <div class=\"w-32 bg-gray-100 h-2 rounded-full\">
+                    <div class=\"bg-papyrusTeal h-2 rounded-full\" style=\"width: 40%\"></div>
+                </div>
+                <span class=\"text-xs font-bold text-papyrusTeal\">40%</span>
+            </div>
+            <button class=\"text-deepInk font-semibold text-sm hover:underline\">Save & Exit</button>
+        </div>
+    </nav>
+
+    <main class=\"max-w-5xl mx-auto py-16 px-6\">
+        <div class=\"grid grid-cols-3 gap-12\">
+            <!-- Form Section -->
+            <div class=\"col-span-2\">
+                <div class=\"mb-10\">
+                    <span class=\"text-papyrusTeal font-bold text-sm uppercase tracking-widest\">Step 3 of 8</span>
+                    <h1 class=\"text-3xl font-bold mt-2\">Reason for Extension</h1>
+                </div>
+
+                <form class=\"space-y-8\">
+                    <div>
+                        <label class=\"block text-lg font-semibold mb-4\">What is the main reason you are requesting an extension of stay?</label>
+                        <div class=\"grid grid-cols-1 gap-4\">
+                            <label class=\"relative flex items-center p-4 border-2 border-gray-200 rounded-papyr cursor-pointer hover:border-papyrusTeal transition group\">
+                                <input type=\"radio\" name=\"reason\" class=\"w-5 h-5 text-papyrusTeal focus:ring-papyrusTeal border-gray-300\">
+                                <div class=\"ml-4\">
+                                    <p class=\"font-bold group-hover:text-papyrusTeal\">Tourism</p>
+                                    <p class=\"text-sm text-gray-500\">Standard 30-day extension for tourists.</p>
+                                </div>
+                            </label>
+                            <label class=\"relative flex items-center p-4 border-2 border-papyrusTeal bg-papyrusTeal/5 rounded-papyr cursor-pointer transition group\">
+                                <input type=\"radio\" name=\"reason\" checked class=\"w-5 h-5 text-papyrusTeal focus:ring-papyrusTeal border-gray-300\">
+                                <div class=\"ml-4\">
+                                    <p class=\"font-bold text-papyrusTeal\">Business / Employment</p>
+                                    <p class=\"text-sm text-gray-500\">For those working with a Work Permit and Non-B Visa.</p>
+                                </div>
+                            </label>
+                            <label class=\"relative flex items-center p-4 border-2 border-gray-200 rounded-papyr cursor-pointer hover:border-papyrusTeal transition group\">
+                                <input type=\"radio\" name=\"reason\" class=\"w-5 h-5 text-papyrusTeal focus:ring-papyrusTeal border-gray-300\">
+                                <div class=\"ml-4\">
+                                    <p class=\"font-bold group-hover:text-papyrusTeal\">Retirement</p>
+                                    <p class=\"text-sm text-gray-500\">For individuals aged 50 or older with financial proof.</p>
+                                </div>
+                            </label>
+                            <label class=\"relative flex items-center p-4 border-2 border-gray-200 rounded-papyr cursor-pointer hover:border-papyrusTeal transition group\">
+                                <input type=\"radio\" name=\"reason\" class=\"w-5 h-5 text-papyrusTeal focus:ring-papyrusTeal border-gray-300\">
+                                <div class=\"ml-4\">
+                                    <p class=\"font-bold group-hover:text-papyrusTeal\">Family / Marriage</p>
+                                    <p class=\"text-sm text-gray-500\">Visiting or living with Thai family members.</p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class=\"pt-8 border-t border-gray-200 flex justify-between\">
+                        <button type=\"button\" class=\"px-8 py-3 border border-gray-300 rounded-lg font-bold text-gray-600 hover:bg-gray-50 transition\">Back</button>
+                        <button type=\"button\" class=\"px-12 py-3 bg-papyrusTeal text-white rounded-lg font-bold shadow-md hover:bg-opacity-90 transition\">Continue</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Sidebar / Explainer -->
+            <div class=\"space-y-6\">
+                <div class=\"bg-white rounded-papyr p-8 border border-gray-100 shadow-sm\">
+                    <h3 class=\"font-bold text-lg mb-4 flex items-center\">
+                        <svg class=\"w-5 h-5 mr-2 text-amberAlert\" fill=\"currentColor\" viewBox=\"0 0 20 20\"><path fill-rule=\"evenodd\" d=\"M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z\" clip-rule=\"evenodd\"></path></svg>
+                        Why this matters
+                    </h3>
+                    <p class=\"text-sm text-gray-600 leading-relaxed\">
+                        Your reason for extension determines the <span class=\"font-bold text-deepInk\">supporting documents</span> you'll need to provide. 
+                    </p>
+                    <div class=\"mt-4 p-4 bg-gray-50 rounded-lg border border-gray-100\">
+                        <p class=\"text-xs font-bold text-gray-400 uppercase tracking-widest mb-2\">Common Tip</p>
+                        <p class=\"text-xs text-gray-500 italic\">
+                            \"If you are extending for work, ensure your Work Permit is valid for at least 3 more months.\"
+                        </p>
+                    </div>
+                </div>
+
+                <div class=\"bg-deepInk text-white rounded-papyr p-8 shadow-xl\">
+                    <h3 class=\"font-bold mb-4 uppercase text-[10px] tracking-[0.2em] text-papyrusTeal\">Required Docs for Next Step</h3>
+                    <ul class=\"space-y-4\">
+                        <li class=\"flex items-start space-x-3\">
+                            <div class=\"mt-1 w-4 h-4 rounded-full border-2 border-white/20\"></div>
+                            <span class=\"text-sm text-gray-300\">Copy of Passport Bio-page</span>
+                        </li>
+                        <li class=\"flex items-start space-x-3\">
+                            <div class=\"mt-1 w-4 h-4 rounded-full border-2 border-white/20\"></div>
+                            <span class=\"text-sm text-gray-300\">Copy of Current Visa / Stamp</span>
+                        </li>
+                        <li class=\"flex items-start space-x-3 text-white/40\">
+                            <div class=\"mt-1 w-4 h-4 rounded-full border-2 border-white/10\"></div>
+                            <span class=\"text-sm italic\">Company Letter (Thai-only)</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

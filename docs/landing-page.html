@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papyr | Stop Deciphering. Start Doing.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepInk: '#1A2B3C',
+                        papyrusTeal: '#2A9D8F',
+                        cloudGrey: '#F8F9FA',
+                        amberAlert: '#F4A261',
+                        greenSeal: '#2D6A4F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'papyr': '12px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; color: #1A2B3C; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .hero-gradient {
+            background: radial-gradient(circle at top right, #e6f4f2, transparent),
+                        radial-gradient(circle at bottom left, #f1f5f9, transparent);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="max-w-7xl mx-auto px-6 py-6 flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+            <div class="w-10 h-10">
+                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="120" y="100" width="40" height="200" rx="4" fill="#1A2B3C" />
+                    <path d="M120 100 Q140 80 160 100 L160 300 Q140 320 120 300 Z" fill="#2A9D8F" opacity="0.8" />
+                    <path d="M160 100 L240 100 Q280 100 280 140 L280 160 Q280 200 240 200 L160 200 Z" fill="#2A9D8F" />
+                </svg>
+            </div>
+            <span class="text-2xl font-bold font-display tracking-tight">Papyr</span>
+        </div>
+        <div class="hidden md:flex space-x-8 items-center">
+            <a href="#" class="text-sm font-medium hover:text-papyrusTeal transition">Features</a>
+            <a href="#" class="text-sm font-medium hover:text-papyrusTeal transition">Pricing</a>
+            <a href="#" class="text-sm font-medium hover:text-papyrusTeal transition">About</a>
+            <button class="bg-deepInk text-white px-6 py-2 rounded-lg font-medium text-sm hover:bg-opacity-90 transition">Login</button>
+            <button class="bg-papyrusTeal text-white px-6 py-2 rounded-lg font-medium text-sm hover:bg-opacity-90 transition">Get Started</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="max-w-7xl mx-auto px-6 pt-20 pb-32 flex flex-col items-center text-center hero-gradient">
+        <h1 class="text-5xl md:text-7xl font-bold text-deepInk mb-6 leading-tight max-w-4xl">
+            Stop Deciphering. <br> <span class="text-papyrusTeal">Start Doing.</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-10 max-w-2xl leading-relaxed">
+            Papyr turns complex bureaucratic documents into plain language, tracks your deadlines, and fills out the forms you need. Peace of mind, one document at a time.
+        </p>
+        <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+            <button class="bg-papyrusTeal text-white px-10 py-4 rounded-xl font-semibold text-lg shadow-lg shadow-teal-700/20 hover:scale-105 transition-transform">
+                Simplify My Paperwork
+            </button>
+            <button class="bg-white border-2 border-gray-100 text-deepInk px-10 py-4 rounded-xl font-semibold text-lg hover:bg-gray-50 transition">
+                How it works
+            </button>
+        </div>
+        
+        <!-- Mockup Preview -->
+        <div class="mt-20 w-full max-w-5xl rounded-2xl overflow-hidden shadow-2xl border-4 border-white">
+            <div class="bg-gray-100 px-4 py-3 border-b border-gray-200 flex items-center space-x-2">
+                <div class="w-3 h-3 rounded-full bg-red-400"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-400"></div>
+                <div class="w-3 h-3 rounded-full bg-green-400"></div>
+                <div class="bg-white text-[10px] text-gray-400 px-4 py-1 rounded-md ml-4 w-64 text-left font-mono">papyr.ai/dashboard</div>
+            </div>
+            <div class="bg-white p-8 md:p-12 text-left">
+                <div class="flex justify-between items-start mb-8">
+                    <div>
+                        <h3 class="text-2xl font-bold text-deepInk">Welcome back, Elena</h3>
+                        <p class="text-gray-500">Your residency renewal is <span class="text-green-600 font-semibold">on track</span>.</p>
+                    </div>
+                    <div class="bg-amberAlert/10 text-amberAlert px-4 py-2 rounded-full text-sm font-bold">
+                        5 DAYS UNTIL NEXT DEADLINE
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="border-2 border-dashed border-gray-200 rounded-papyr p-10 flex flex-col items-center justify-center text-center">
+                        <div class="w-12 h-12 bg-papyrusTeal/10 rounded-full flex items-center justify-center mb-4">
+                            <svg class="w-6 h-6 text-papyrusTeal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+                        </div>
+                        <p class="font-medium text-deepInk">Drop any document here</p>
+                        <p class="text-xs text-gray-400 mt-1">PDF, JPG, or PNG</p>
+                    </div>
+                    <div class="bg-cloudGrey rounded-papyr p-6">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <div class="w-8 h-8 bg-papyrusTeal rounded-lg"></div>
+                            <h4 class="font-semibold text-deepInk">Residency Permit Notice</h4>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="h-3 w-full bg-gray-200 rounded"></div>
+                            <div class="h-3 w-3/4 bg-gray-200 rounded"></div>
+                            <div class="h-3 w-5/6 bg-gray-200 rounded"></div>
+                        </div>
+                        <div class="mt-6 pt-6 border-t border-gray-200 flex justify-between items-center">
+                            <span class="text-xs font-bold text-greenSeal uppercase tracking-widest">Translated to Plain English</span>
+                            <button class="text-papyrusTeal text-xs font-bold hover:underline">View Summary &rarr;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="bg-white py-32">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-20">
+                <h2 class="text-3xl md:text-5xl font-bold text-deepInk mb-6">Bureaucracy is hard. <br>Papyr makes it easy.</h2>
+                <p class="text-gray-500 max-w-2xl mx-auto">We designed Papyr to be your personal guide through the maze of government forms and official notices.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+                <!-- Feature 1 -->
+                <div class="group">
+                    <div class="w-16 h-16 bg-cloudGrey rounded-2xl flex items-center justify-center mb-6 group-hover:bg-papyrusTeal transition-colors">
+                        <svg class="w-8 h-8 text-papyrusTeal group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5h12M9 3v2m1.048 9.5A18.022 18.022 0 0112 12m4.776 5.108c1.347-1.125 2.115-2.425 2.115-3.608 0-2.5-3-4.5-6.5-4.5-1.572 0-3.003.407-4.116 1.092M10 16v.01M10 12v2"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deepInk mb-4">AI "Plain Language" Translator</h3>
+                    <p class="text-gray-600">Upload that scary letter from the tax office. We'll give you a 3-bullet point summary of what it actually means and what you need to do.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="group">
+                    <div class="w-16 h-16 bg-cloudGrey rounded-2xl flex items-center justify-center mb-6 group-hover:bg-papyrusTeal transition-colors">
+                        <svg class="w-8 h-8 text-papyrusTeal group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deepInk mb-4">Proactive Deadline Tracker</h3>
+                    <p class="text-gray-600">No more last-minute panic. We track your visa renewals, tax filings, and insurance payments, sending you friendly reminders well in advance.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="group">
+                    <div class="w-16 h-16 bg-cloudGrey rounded-2xl flex items-center justify-center mb-6 group-hover:bg-papyrusTeal transition-colors">
+                        <svg class="w-8 h-8 text-papyrusTeal group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-deepInk mb-4">Guided Form Filler</h3>
+                    <p class="text-gray-600">Tired of 20-page PDFs? Answer a few simple questions in Papyr, and we'll automatically generate the completed government forms for you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="bg-deepInk py-32 text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between">
+            <div class="md:w-1/2 mb-16 md:mb-0">
+                <h2 class="text-4xl md:text-5xl font-bold mb-8">Trusted by thousands of global citizens.</h2>
+                <div class="flex items-center space-x-4 mb-8">
+                    <div class="flex -space-x-2">
+                        <img src="https://ui-avatars.com/api/?name=User+1&background=2A9D8F&color=fff" class="w-12 h-12 rounded-full border-4 border-deepInk" />
+                        <img src="https://ui-avatars.com/api/?name=User+2&background=F4A261&color=fff" class="w-12 h-12 rounded-full border-4 border-deepInk" />
+                        <img src="https://ui-avatars.com/api/?name=User+3&background=2D6A4F&color=fff" class="w-12 h-12 rounded-full border-4 border-deepInk" />
+                        <img src="https://ui-avatars.com/api/?name=User+4&background=2A9D8F&color=fff" class="w-12 h-12 rounded-full border-4 border-deepInk" />
+                    </div>
+                    <p class="text-gray-400"><span class="text-white font-bold">12,000+</span> documents processed this month.</p>
+                </div>
+                <blockquote class="text-2xl italic text-gray-300 border-l-4 border-papyrusTeal pl-8 py-2">
+                    "Papyr literally saved my residency permit renewal. I was so confused by the German letter, but Papyr told me exactly what was missing in seconds."
+                    <footer class="mt-4 not-italic text-sm font-bold text-white uppercase tracking-widest">— Elena, Digital Nomad in Berlin</footer>
+                </blockquote>
+            </div>
+            <div class="md:w-1/3 relative">
+                <div class="absolute top-0 -right-20 w-96 h-96 bg-papyrusTeal/10 rounded-full blur-3xl"></div>
+                <div class="relative bg-white/5 border border-white/10 rounded-3xl p-8 backdrop-blur-sm">
+                    <div class="space-y-6">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-bold text-gray-400 uppercase">Current Subscriptions</span>
+                            <span class="bg-greenSeal text-[10px] font-bold px-2 py-1 rounded">LIVE</span>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <div class="w-12 h-12 bg-amberAlert rounded-xl"></div>
+                            <div>
+                                <p class="font-bold">Premium Tier</p>
+                                <p class="text-xs text-gray-500">Multi-doc workflow enabled</p>
+                            </div>
+                        </div>
+                        <div class="h-2 w-full bg-white/10 rounded-full overflow-hidden">
+                            <div class="h-full bg-papyrusTeal w-2/3"></div>
+                        </div>
+                        <button class="w-full bg-white text-deepInk py-3 rounded-xl font-bold hover:bg-gray-100 transition">Upgrade to Premium</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-cloudGrey py-20 border-t border-gray-200">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-12">
+            <div class="col-span-2 md:col-span-1">
+                <div class="flex items-center space-x-2 mb-6">
+                    <div class="w-8 h-8">
+                        <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                            <rect x="120" y="100" width="40" height="200" rx="4" fill="#1A2B3C" />
+                            <path d="M120 100 Q140 80 160 100 L160 300 Q140 320 120 300 Z" fill="#2A9D8F" opacity="0.8" />
+                            <path d="M160 100 L240 100 Q280 100 280 140 L280 160 Q280 200 240 200 L160 200 Z" fill="#2A9D8F" />
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold font-display tracking-tight text-deepInk">Papyr</span>
+                </div>
+                <p class="text-sm text-gray-500 leading-relaxed">Making the world's bureaucracy accessible to everyone, regardless of language or background.</p>
+            </div>
+            <div>
+                <h4 class="font-bold text-deepInk mb-6 uppercase text-xs tracking-widest">Product</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-papyrusTeal transition">Features</a></li>
+                    <li><a href="#" class="hover:text-papyrusTeal transition">Pricing</a></li>
+                    <li><a href="#" class="hover:text-papyrusTeal transition">API</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-deepInk mb-6 uppercase text-xs tracking-widest">Legal</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-papyrusTeal transition">Privacy</a></li>
+                    <li><a href="#" class="hover:text-papyrusTeal transition">Terms</a></li>
+                    <li><a href="#" class="hover:text-papyrusTeal transition">Security</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-deepInk mb-6 uppercase text-xs tracking-widest">Connect</h4>
+                <ul class="space-y-4 text-sm text-gray-500">
+                    <li><a href="#" class="hover:text-papyrusTeal transition">Twitter</a></li>
+                    <li><a href="#" class="hover:text-papyrusTeal transition">LinkedIn</a></li>
+                    <li><a href="#" class="hover:text-papyrusTeal transition">Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 mt-20 pt-10 border-t border-gray-200 flex justify-between items-center text-xs text-gray-400">
+            <p>&copy; 2026 Papyr AI Services. All rights reserved.</p>
+            <p>Built for global citizens, everywhere.</p>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<svg width="400" height="400" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Define Colors -->
+  <defs>
+    <linearGradient id="papyrusTealGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2A9D8F;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#21867a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- The "P" / Paper / Scroll Concept -->
+  
+  <!-- The Stem (rolled paper) -->
+  <rect x="120" y="100" width="40" height="200" rx="4" fill="#1A2B3C" />
+  <path d="M120 100 Q140 80 160 100 L160 300 Q140 320 120 300 Z" fill="#2A9D8F" opacity="0.8" />
+
+  <!-- The Loop (completeness / paper fold) -->
+  <path d="M160 100 
+           L240 100 
+           Q280 100 280 140 
+           L280 160 
+           Q280 200 240 200 
+           L160 200 
+           Z" fill="url(#papyrusTealGrad)" />
+  
+  <!-- Subtle detail to show the "fold" -->
+  <path d="M160 100 L180 120 L180 180 L160 200" fill="#000" opacity="0.1" />
+
+  <!-- The wordmark (optional inclusion in SVG, but usually separate) -->
+</svg>

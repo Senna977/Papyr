@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papyr Design System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepInk: '#1A2B3C',
+                        papyrusTeal: '#2A9D8F',
+                        cloudGrey: '#F8F9FA',
+                        amberAlert: '#F4A261',
+                        greenSeal: '#2D6A4F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'papyr': '12px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; color: #1A2B3C; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class="p-10">
+    <header class="mb-12">
+        <h1 class="text-4xl font-bold text-deepInk mb-2">Papyr Design System</h1>
+        <p class="text-lg text-gray-600">Making bureaucracy simple, clear, and less intimidating.</p>
+    </header>
+
+    <section class="mb-12">
+        <h2 class="text-2xl font-semibold mb-6 border-b pb-2">Logo</h2>
+        <div class="flex items-center space-x-12">
+            <div class="w-48 h-20 bg-white rounded-papyr border border-gray-100 p-4 shadow-sm flex items-center justify-center">
+                <img src="papyr-logo.svg" alt="Papyr Logo" class="w-full">
+            </div>
+            <div>
+                <p class="font-medium text-deepInk mb-2">Papyr Full Logo</p>
+                <p class="text-sm text-gray-500 max-w-sm">The primary brand mark featuring the Modern Papyrus icon and wordmark.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-2xl font-semibold mb-6 border-b pb-2">Templates & Mockups</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <a href="landing.html" class="block p-6 bg-white border border-gray-100 rounded-papyr shadow-sm hover:shadow-md transition group">
+                <h3 class="font-bold text-lg mb-2 group-hover:text-papyrusTeal">Marketing Landing Page</h3>
+                <p class="text-sm text-gray-500">The public-facing site communicating the core value proposition.</p>
+            </a>
+            <a href="mockups.html" class="block p-6 bg-white border border-gray-100 rounded-papyr shadow-sm hover:shadow-md transition group">
+                <h3 class="font-bold text-lg mb-2 group-hover:text-papyrusTeal">Core Product Screens</h3>
+                <p class="text-sm text-gray-500">Dashboard, Upload, and Document Explanation (The Translator).</p>
+            </a>
+            <a href="tax-center.html" class="block p-6 bg-white border border-gray-100 rounded-papyr shadow-sm hover:shadow-md transition group">
+                <h3 class="font-bold text-lg mb-2 group-hover:text-papyrusTeal">Tax Center</h3>
+                <p class="text-sm text-gray-500">Centralized hub for country-specific tax compliance and deadlines.</p>
+            </a>
+            <a href="form-filler.html" class="block p-6 bg-white border border-gray-100 rounded-papyr shadow-sm hover:shadow-md transition group">
+                <h3 class="font-bold text-lg mb-2 group-hover:text-papyrusTeal">Guided Form Filler</h3>
+                <p class="text-sm text-gray-500">Step-by-step wizard for bureaucratic form completion with real-time explainers.</p>
+            </a>
+            <a href="upload-flow.html" class="block p-6 bg-white border border-gray-100 rounded-papyr shadow-sm hover:shadow-md transition group">
+                <h3 class="font-bold text-lg mb-2 group-hover:text-papyrusTeal">AI Translator Flow</h3>
+                <p class="text-sm text-gray-500">Full UX journey: Upload → Animated Processing → Results Page.</p>
+            </a>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-2xl font-semibold mb-6 border-b pb-2">Colors</h2>
+        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+            <div>
+                <div class="h-24 bg-deepInk rounded-papyr mb-2"></div>
+                <p class="font-medium">Deep Ink</p>
+                <p class="text-sm text-gray-500">#1A2B3C</p>
+            </div>
+            <div>
+                <div class="h-24 bg-papyrusTeal rounded-papyr mb-2"></div>
+                <p class="font-medium">Papyrus Teal</p>
+                <p class="text-sm text-gray-500">#2A9D8F</p>
+            </div>
+            <div>
+                <div class="h-24 bg-cloudGrey rounded-papyr mb-2 border"></div>
+                <p class="font-medium">Cloud Grey</p>
+                <p class="text-sm text-gray-500">#F8F9FA</p>
+            </div>
+            <div>
+                <div class="h-24 bg-amberAlert rounded-papyr mb-2"></div>
+                <p class="font-medium">Amber Alert</p>
+                <p class="text-sm text-gray-500">#F4A261</p>
+            </div>
+            <div>
+                <div class="h-24 bg-greenSeal rounded-papyr mb-2"></div>
+                <p class="font-medium">Green Seal</p>
+                <p class="text-sm text-gray-500">#2D6A4F</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-2xl font-semibold mb-6 border-b pb-2">Typography</h2>
+        <div class="space-y-6">
+            <div>
+                <p class="text-sm text-gray-500 mb-2">Display / Montserrat Bold</p>
+                <h1 class="text-5xl font-bold">The quick brown fox jumps over the lazy dog</h1>
+            </div>
+            <div>
+                <p class="text-sm text-gray-500 mb-2">Heading / Montserrat SemiBold</p>
+                <h2 class="text-3xl font-semibold">Your Bureaucracy, Simplified.</h2>
+            </div>
+            <div>
+                <p class="text-sm text-gray-500 mb-2">Body / Inter Regular</p>
+                <p class="text-lg">Papyr turns bureaucratic documents into plain language, fills missing forms, tracks deadlines, and generates checklists — so expats, immigrants, freelancers, and small business owners stop spending hours deciphering paperwork.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-12">
+        <h2 class="text-2xl font-semibold mb-6 border-b pb-2">Components (Preview)</h2>
+        <div class="space-y-8">
+            <div>
+                <p class="text-sm text-gray-500 mb-4">Buttons</p>
+                <div class="flex gap-4">
+                    <button class="bg-papyrusTeal text-white px-6 py-2 rounded-lg font-medium hover:bg-opacity-90 transition">Primary Action</button>
+                    <button class="border border-papyrusTeal text-papyrusTeal px-6 py-2 rounded-lg font-medium hover:bg-papyrusTeal hover:text-white transition">Secondary Action</button>
+                </div>
+            </div>
+
+            <div>
+                <p class="text-sm text-gray-500 mb-4">Document Card</p>
+                <div class="max-w-sm bg-white p-6 rounded-papyr shadow-sm border border-gray-100">
+                    <div class="flex justify-between items-start mb-4">
+                        <h3 class="font-semibold text-lg">Residency Permit Application</h3>
+                        <span class="bg-amberAlert bg-opacity-20 text-orange-700 text-xs font-bold px-2 py-1 rounded">5 DAYS LEFT</span>
+                    </div>
+                    <p class="text-sm text-gray-600 mb-4">Application for the renewal of your temporary residence permit for work purposes.</p>
+                    <div class="w-full bg-gray-100 h-2 rounded-full mb-4">
+                        <div class="bg-papyrusTeal h-2 rounded-full" style="width: 65%"></div>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xs text-gray-500">65% Complete</span>
+                        <a href="#" class="text-papyrusTeal text-sm font-medium">Continue &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

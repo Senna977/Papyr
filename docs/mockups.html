@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papyr Product Mockups</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepInk: '#1A2B3C',
+                        papyrusTeal: '#2A9D8F',
+                        cloudGrey: '#F8F9FA',
+                        amberAlert: '#F4A261',
+                        greenSeal: '#2D6A4F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'papyr': '12px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; color: #1A2B3C; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .nav-link.active { border-bottom: 2px solid #2A9D8F; color: #2A9D8F; font-weight: 600; }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation Bar -->
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-2xl font-bold text-deepInk tracking-tight font-display">Papyr</span>
+                    </div>
+                    <div class="hidden sm:ml-8 sm:flex sm:space-x-8 h-full">
+                        <a href="#dashboard" class="nav-link active inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900">Dashboard</a>
+                        <a href="#upload" class="nav-link inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-700">Upload</a>
+                        <a href="tax-center.html" class="nav-link inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-700">Tax Center</a>
+                        <a href="form-filler.html" class="nav-link inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-700">Form Filler</a>
+                        <a href="upload-flow.html" class="nav-link inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-700">Upload Flow</a>
+                        <a href="#deadlines" class="nav-link inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-700">Deadlines</a>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    <button class="bg-papyrusTeal text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-opacity-90 transition">New Document</button>
+                    <div class="ml-4 flex items-center">
+                        <img class="h-8 w-8 rounded-full bg-gray-200" src="https://ui-avatars.com/api/?name=Elena+Expat&background=2A9D8F&color=fff" alt="User Avatar">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        
+        <!-- Dashboard Section -->
+        <section id="dashboard" class="mb-16">
+            <div class="flex justify-between items-end mb-8">
+                <div>
+                    <h1 class="text-3xl font-bold text-deepInk">Welcome back, Elena</h1>
+                    <p class="text-gray-500">Your bureaucracy status is <span class="text-green-600 font-semibold">on track</span>.</p>
+                </div>
+                <div class="text-right">
+                    <span class="text-xs font-bold text-gray-400 uppercase tracking-widest">Global Status</span>
+                    <div class="flex items-center mt-1">
+                        <div class="flex space-x-1">
+                            <div class="w-8 h-2 bg-greenSeal rounded-full"></div>
+                            <div class="w-8 h-2 bg-greenSeal rounded-full"></div>
+                            <div class="w-8 h-2 bg-gray-200 rounded-full"></div>
+                        </div>
+                        <span class="ml-3 text-sm font-medium text-gray-600">67% Compliance</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- Active Process Card -->
+                <div class="bg-white p-6 rounded-papyr shadow-sm border border-gray-100 col-span-2">
+                    <h3 class="font-semibold text-lg mb-4">Active Processes</h3>
+                    <div class="space-y-4">
+                        <div class="p-4 border border-gray-100 rounded-xl bg-gray-50 flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="bg-papyrusTeal bg-opacity-10 p-3 rounded-lg mr-4">
+                                    <svg class="w-6 h-6 text-papyrusTeal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Residency Permit Renewal</h4>
+                                    <p class="text-xs text-gray-500 italic text-amber-600">Action Required: Upload Health Insurance</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-xs font-bold text-amberAlert mb-1">DUE IN 5 DAYS</div>
+                                <div class="w-24 bg-gray-200 h-1.5 rounded-full">
+                                    <div class="bg-papyrusTeal h-1.5 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-4 border border-gray-100 rounded-xl bg-white flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-3 rounded-lg mr-4">
+                                    <svg class="w-6 h-6 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10h18M7 15h1m4 0h1m4 0h1m-7 4h12a2 2 0 002-2V5a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold">Tax ID Setup (Steuernummer)</h4>
+                                    <p class="text-xs text-gray-500">Status: Waiting for Authorities</p>
+                                </div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-xs font-bold text-gray-400 mb-1">STEP 2 OF 4</div>
+                                <div class="w-24 bg-gray-200 h-1.5 rounded-full">
+                                    <div class="bg-blue-600 h-1.5 rounded-full" style="width: 40%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deadline Sidebar -->
+                <div class="bg-white p-6 rounded-papyr shadow-sm border border-gray-100">
+                    <h3 class="font-semibold text-lg mb-4">Upcoming Deadlines</h3>
+                    <div class="space-y-6">
+                        <div class="flex">
+                            <div class="flex flex-col items-center mr-4">
+                                <span class="text-xs font-bold text-gray-400">JUN</span>
+                                <span class="text-lg font-bold text-deepInk leading-none">05</span>
+                            </div>
+                            <div class="border-l-4 border-amberAlert pl-3">
+                                <h4 class="text-sm font-semibold">Visa Appointment</h4>
+                                <p class="text-xs text-gray-500">Ausländerbehörde, 10:30 AM</p>
+                            </div>
+                        </div>
+                        <div class="flex">
+                            <div class="flex flex-col items-center mr-4">
+                                <span class="text-xs font-bold text-gray-400">JUN</span>
+                                <span class="text-lg font-bold text-deepInk leading-none">15</span>
+                            </div>
+                            <div class="border-l-4 border-gray-200 pl-3">
+                                <h4 class="text-sm font-semibold">City Tax Payment</h4>
+                                <p class="text-xs text-gray-500">Quarterly Contribution</p>
+                            </div>
+                        </div>
+                        <div class="flex opacity-50">
+                            <div class="flex flex-col items-center mr-4">
+                                <span class="text-xs font-bold text-gray-400">MAY</span>
+                                <span class="text-lg font-bold text-deepInk leading-none">28</span>
+                            </div>
+                            <div class="border-l-4 border-greenSeal pl-3">
+                                <h4 class="text-sm font-semibold">Rental Contract Review</h4>
+                                <p class="text-xs text-gray-500">Completed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="w-full mt-6 text-sm text-papyrusTeal font-semibold hover:underline">View Calendar &rarr;</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Document Upload Section -->
+        <section id="upload" class="mb-16">
+            <h2 class="text-2xl font-bold text-deepInk mb-6">Process a New Document</h2>
+            <div class="bg-white p-12 rounded-papyr border-2 border-dashed border-gray-200 flex flex-col items-center justify-center text-center">
+                <div class="bg-papyrusTeal bg-opacity-10 p-6 rounded-full mb-4">
+                    <svg class="w-12 h-12 text-papyrusTeal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 16a4 4 0 01-.88-7.903A5 5 0 1115.9 6L16 6a5 5 0 011 9.9M15 13l-3-3m0 0l-3 3m3-3v12"></path></svg>
+                </div>
+                <h3 class="text-xl font-semibold mb-2">Drag and drop your document here</h3>
+                <p class="text-gray-500 mb-6 max-w-sm">We'll automatically translate the bureaucratic language and highlight what you need to do next.</p>
+                <div class="flex space-x-4">
+                    <button class="bg-papyrusTeal text-white px-8 py-3 rounded-lg font-semibold shadow-md hover:bg-opacity-90 transition">Browse Files</button>
+                    <button class="bg-white border border-gray-300 text-gray-700 px-8 py-3 rounded-lg font-semibold hover:bg-gray-50 transition">Connect Email</button>
+                </div>
+                <p class="mt-6 text-xs text-gray-400 italic">Supports PDF, JPG, PNG up to 25MB. Secure and encrypted.</p>
+            </div>
+        </section>
+
+        <!-- Document Explanation Section ("The Translator") -->
+        <section id="explanation" class="mb-16">
+            <div class="flex items-center justify-between mb-6">
+                <div class="flex items-center">
+                    <a href="#" class="text-papyrusTeal mr-4">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                    </a>
+                    <h2 class="text-2xl font-bold text-deepInk">Document Explanation</h2>
+                </div>
+                <div class="flex space-x-2">
+                    <span class="bg-greenSeal bg-opacity-10 text-greenSeal text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">Identified: Official Notice</span>
+                    <button class="text-gray-400 hover:text-gray-600"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8.684 13.342C8.886 12.938 9 12.482 9 12c0-.482-.114-.938-.316-1.342m0 2.684a3 3 0 110-2.684m0 2.684l6.632 3.316m-6.632-6l6.632-3.316m0 0a3 3 0 105.367-2.684 3 3 0 00-5.367 2.684zm0 9.316a3 3 0 105.368 2.684 3 3 0 00-5.368-2.684z"></path></svg></button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 border border-gray-200 rounded-papyr overflow-hidden shadow-lg">
+                <!-- Original Document View -->
+                <div class="bg-gray-100 p-8 border-r border-gray-200 min-h-[600px] overflow-y-auto">
+                    <div class="bg-white shadow-sm p-10 min-h-[800px] text-[10px] text-gray-800 leading-relaxed font-serif">
+                        <div class="text-center mb-8 border-b pb-4">
+                            <h4 class="font-bold text-sm">Stadtverwaltung Musterstadt</h4>
+                            <p>Amt für öffentliche Ordnung - Ausländerangelegenheiten</p>
+                        </div>
+                        <p class="mb-4 font-bold">Betreff: Verlängerung Ihres Aufenthaltstitels gemäß § 18b Abs. 1 AufenthG</p>
+                        <p class="mb-4">Sehr geehrte Frau Elena Expat,</p>
+                        <p class="mb-4 text-justify">nach Prüfung Ihrer Unterlagen teilen wir Ihnen mit, dass die Geltungsdauer Ihres derzeitigen Aufenthaltstitels in Kürze abläuft. Zur Bearbeitung Ihres Verlängerungsantrags sind gemäß der geltenden Rechtslage weitere Nachweise über den Fortbestand Ihres Krankenversicherungsschutzes erforderlich...</p>
+                        <p class="mb-4 text-justify">...Sollten diese Unterlagen nicht bis zum 05.06.2026 eingereicht werden, kann eine abschließende Entscheidung über Ihren Antrag nicht getroffen werden. Dies könnte zur Folge haben, dass Ihre Erwerbstätigkeit vorübergehend untersagt wird...</p>
+                        <div class="mt-20 border-t pt-2 w-40">
+                            <p class="italic text-[8px]">Unterschrift i.A.</p>
+                        </div>
+                        <!-- Highlights on original -->
+                        <div class="mt-4 bg-yellow-100 bg-opacity-50 p-1 border-l-2 border-yellow-400"> § 18b Abs. 1 AufenthG</div>
+                        <div class="mt-4 bg-red-100 bg-opacity-50 p-1 border-l-2 border-red-400"> 05.06.2026 </div>
+                    </div>
+                </div>
+
+                <!-- Plain Language Explanation -->
+                <div class="bg-white p-8">
+                    <div class="mb-8">
+                        <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-2">Plain Language Summary</h3>
+                        <p class="text-xl font-medium text-deepInk">The city needs proof of health insurance to renew your visa by June 5th.</p>
+                    </div>
+
+                    <div class="space-y-6 mb-10">
+                        <div class="flex items-start">
+                            <div class="bg-papyrusTeal bg-opacity-10 p-2 rounded-lg mr-4 mt-1">
+                                <svg class="w-5 h-5 text-papyrusTeal" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-deepInk">What this document is</h4>
+                                <p class="text-sm text-gray-600">A formal request from the Immigration Office regarding your work visa renewal.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-amberAlert bg-opacity-10 p-2 rounded-lg mr-4 mt-1">
+                                <svg class="w-5 h-5 text-amberAlert" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-deepInk">The Risk</h4>
+                                <p class="text-sm text-gray-600">If you don't respond, you might be legally forced to stop working temporarily after June 5th.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mb-10">
+                        <h3 class="text-sm font-bold text-gray-400 uppercase tracking-widest mb-4">Required Actions</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center p-3 border border-gray-100 rounded-lg hover:bg-gray-50 transition cursor-pointer">
+                                <div class="w-5 h-5 border-2 border-papyrusTeal rounded mr-3"></div>
+                                <span class="text-sm">Get current insurance certificate (Mitgliedsbescheinigung)</span>
+                                <svg class="w-4 h-4 ml-auto text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                            </li>
+                            <li class="flex items-center p-3 border border-gray-100 rounded-lg hover:bg-gray-50 transition cursor-pointer">
+                                <div class="w-5 h-5 border-2 border-papyrusTeal rounded mr-3"></div>
+                                <span class="text-sm">Upload to Immigration Portal</span>
+                                <svg class="w-4 h-4 ml-auto text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Expert Tips / Context -->
+                    <div class="bg-blue-50 p-4 rounded-lg mb-10 border-l-4 border-blue-400">
+                        <h4 class="text-sm font-bold text-blue-800 mb-1">💡 Papyr Pro-Tip: Fiktionswirkung</h4>
+                        <p class="text-xs text-blue-700 leading-relaxed">
+                            Since you are applying <b>before</b> your current visa expires, your legal status is automatically extended in Germany until they reach a decision. This is called "Fiktionswirkung." You don't need to worry about being illegal!
+                        </p>
+                    </div>
+
+                    <div class="mt-auto pt-6 border-t border-gray-100 flex justify-between items-center">
+                        <div>
+                            <p class="text-xs text-gray-400">Detected Language</p>
+                            <p class="text-sm font-medium">German (Formal)</p>
+                        </div>
+                        <button class="bg-papyrusTeal text-white px-6 py-2 rounded-lg font-semibold hover:bg-opacity-90 transition">Add to Tracker</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Deadlines Section -->
+        <section id="deadlines" class="mb-16">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-deepInk">Full Compliance Calendar</h2>
+                <div class="flex bg-white border border-gray-200 rounded-lg p-1">
+                    <button class="px-4 py-1 text-sm font-medium bg-gray-100 rounded-md">List View</button>
+                    <button class="px-4 py-1 text-sm font-medium text-gray-500 hover:text-gray-700">Calendar View</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-papyr shadow-sm border border-gray-100 overflow-hidden">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Deadline</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Document / Task</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Category</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Status</th>
+                            <th scope="col" class="px-6 py-3 text-right text-xs font-bold text-gray-500 uppercase tracking-wider">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <!-- Urgent -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 rounded-full bg-amberAlert mr-3"></div>
+                                    <span class="text-sm font-semibold text-deepInk">June 05, 2026</span>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-gray-900 font-medium">Health Insurance Proof</div>
+                                <div class="text-xs text-gray-500">Immigration Office Request</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="px-2 py-1 text-[10px] font-bold bg-blue-100 text-blue-700 rounded-full">VISA</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="text-xs text-amber-600 font-semibold">Missing Info</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#" class="text-papyrusTeal hover:text-opacity-80">Upload &rarr;</a>
+                            </td>
+                        </tr>
+                        <!-- Normal -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 rounded-full bg-gray-300 mr-3"></div>
+                                    <span class="text-sm font-medium text-gray-600">June 15, 2026</span>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-gray-900 font-medium">Quarterly VAT Filing</div>
+                                <div class="text-xs text-gray-500">Tax Office (Finanzamt)</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="px-2 py-1 text-[10px] font-bold bg-green-100 text-green-700 rounded-full">TAXES</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="text-xs text-gray-500 font-medium">Upcoming</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#" class="text-papyrusTeal hover:text-opacity-80">Prepare &rarr;</a>
+                            </td>
+                        </tr>
+                        <!-- Far away -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 rounded-full bg-gray-300 mr-3"></div>
+                                    <span class="text-sm font-medium text-gray-600">Sept 30, 2026</span>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-gray-900 font-medium">Passport Expiration Check</div>
+                                <div class="text-xs text-gray-500">Personal Compliance</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="px-2 py-1 text-[10px] font-bold bg-purple-100 text-purple-700 rounded-full">ID</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="text-xs text-gray-500 font-medium">Automated Check</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#" class="text-papyrusTeal hover:text-opacity-80">Details &rarr;</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="mt-20 border-t border-gray-200 py-12 text-center">
+            <p class="text-gray-400 text-sm">&copy; 2026 Papyr AI Document Services. All rights reserved.</p>
+            <div class="flex justify-center space-x-6 mt-4">
+                <a href="#" class="text-gray-400 hover:text-gray-600 text-xs">Privacy Policy</a>
+                <a href="#" class="text-gray-400 hover:text-gray-600 text-xs">Terms of Service</a>
+                <a href="#" class="text-gray-400 hover:text-gray-600 text-xs">Security</a>
+            </div>
+        </footer>
+
+    </main>
+</body>
+</html>

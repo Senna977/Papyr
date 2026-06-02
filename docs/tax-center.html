@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tax Center - Papyr</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepInk: '#1A2B3C',
+                        papyrusTeal: '#2A9D8F',
+                        cloudGrey: '#F8F9FA',
+                        amberAlert: '#F4A261',
+                        greenSeal: '#2D6A4F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'papyr': '12px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+    </style>
+</head>
+<body class=\"text-deepInk\">
+    <div class=\"flex min-h-screen\">
+        <!-- Sidebar -->
+        <aside class=\"w-64 bg-deepInk text-white flex flex-col\">
+            <div class=\"p-8\">
+                <img src=\"papyr-logo.svg\" alt=\"Papyr Logo\" class=\"h-8 brightness-0 invert\">
+            </div>
+            <nav class=\"flex-1 px-4 space-y-2\">
+                <a href=\"#\" class=\"flex items-center space-x-3 p-3 rounded-lg hover:bg-white/10 transition\">
+                    <svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6\"></path></svg>
+                    <span class=\"font-medium\">Dashboard</span>
+                </a>
+                <a href=\"#\" class=\"flex items-center space-x-3 p-3 rounded-lg hover:bg-white/10 transition\">
+                    <svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z\"></path></svg>
+                    <span class=\"font-medium\">My Documents</span>
+                </a>
+                <a href=\"#\" class=\"flex items-center space-x-3 p-3 rounded-lg bg-papyrusTeal transition\">
+                    <svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z\"></path></svg>
+                    <span class=\"font-medium\">Tax Center</span>
+                </a>
+                <a href=\"#\" class=\"flex items-center space-x-3 p-3 rounded-lg hover:bg-white/10 transition\">
+                    <svg class=\"w-5 h-5\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z\"></path></svg>
+                    <span class=\"font-medium\">Deadlines</span>
+                </a>
+            </nav>
+            <div class=\"p-4 mt-auto\">
+                <div class=\"bg-white/5 p-4 rounded-xl border border-white/10\">
+                    <p class=\"text-xs text-gray-400 font-bold uppercase tracking-wider mb-2\">Premium Plan</p>
+                    <p class=\"text-sm font-medium\">Unlimited Processing</p>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class=\"flex-1 overflow-y-auto p-12\">
+            <header class=\"flex justify-between items-center mb-12\">
+                <div>
+                    <h1 class=\"text-4xl font-bold mb-2\">Tax Center</h1>
+                    <p class=\"text-gray-500 font-medium\">Elena Expat &bull; Berlin, Germany</p>
+                </div>
+                <div class=\"flex space-x-4\">
+                    <button class=\"bg-white border border-gray-200 px-6 py-2 rounded-lg font-semibold shadow-sm hover:bg-gray-50 transition\">Switch Persona</button>
+                    <button class=\"bg-papyrusTeal text-white px-6 py-2 rounded-lg font-semibold shadow-md hover:bg-opacity-90 transition\">File Document</button>
+                </div>
+            </header>
+
+            <div class=\"grid grid-cols-3 gap-8\">
+                <!-- Left Column: Deadlines & Actions -->
+                <div class=\"col-span-2 space-y-8\">
+                    <!-- Critical Alert -->
+                    <div class=\"bg-amberAlert bg-opacity-10 border border-amberAlert p-6 rounded-papyr flex items-center space-x-6\">
+                        <div class=\"bg-amberAlert p-3 rounded-full\">
+                            <svg class=\"w-6 h-6 text-white\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z\"></path></svg>
+                        </div>
+                        <div class=\"flex-1\">
+                            <h3 class=\"font-bold text-lg\">Annual Tax Return (Einkommensteuererklärung)</h3>
+                            <p class=\"text-sm text-gray-700\">Deadline: <span class=\"font-bold\">July 31, 2026</span> (52 days remaining)</p>
+                        </div>
+                        <button class=\"bg-amberAlert text-white px-6 py-2 rounded-lg font-bold shadow-sm\">Start Filing</button>
+                    </div>
+
+                    <!-- Tax Forms Overview -->
+                    <div class=\"bg-white rounded-papyr border border-gray-100 shadow-sm overflow-hidden\">
+                        <div class=\"p-6 border-b border-gray-100 bg-gray-50\">
+                            <h3 class=\"font-bold\">Required Forms</h3>
+                        </div>
+                        <div class=\"divide-y divide-gray-100\">
+                            <div class=\"p-6 flex items-center justify-between\">
+                                <div class=\"flex items-center space-x-4\">
+                                    <div class=\"bg-papyrusTeal/10 p-2 rounded-lg\">
+                                        <svg class=\"w-6 h-6 text-papyrusTeal\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z\"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class=\"font-bold\">Anlage N</p>
+                                        <p class=\"text-xs text-gray-500\">Income from employment</p>
+                                    </div>
+                                </div>
+                                <span class=\"text-xs font-bold text-greenSeal bg-greenSeal/10 px-3 py-1 rounded-full uppercase tracking-widest\">Ready</span>
+                            </div>
+                            <div class=\"p-6 flex items-center justify-between\">
+                                <div class=\"flex items-center space-x-4\">
+                                    <div class=\"bg-gray-100 p-2 rounded-lg\">
+                                        <svg class=\"w-6 h-6 text-gray-400\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M12 6v6m0 0v6m0-6h6m-6 0H6\"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class=\"font-bold\">Anlage S</p>
+                                        <p class=\"text-xs text-gray-500\">Income from self-employment</p>
+                                    </div>
+                                </div>
+                                <button class=\"text-papyrusTeal text-sm font-bold hover:underline\">Add Form</button>
+                            </div>
+                            <div class=\"p-6 flex items-center justify-between\">
+                                <div class=\"flex items-center space-x-4\">
+                                    <div class=\"bg-papyrusTeal/10 p-2 rounded-lg\">
+                                        <svg class=\"w-6 h-6 text-papyrusTeal\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z\"></path></svg>
+                                    </div>
+                                    <div>
+                                        <p class=\"font-bold\">EÜR (Profit/Loss Statement)</p>
+                                        <p class=\"text-xs text-gray-500\">Mandatory for freelancers</p>
+                                    </div>
+                                </div>
+                                <span class=\"text-xs font-bold text-amberAlert bg-amberAlert/10 px-3 py-1 rounded-full uppercase tracking-widest\">Missing Data</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Checklist -->
+                    <div class=\"bg-white rounded-papyr border border-gray-100 shadow-sm p-8\">
+                        <h3 class=\"text-xl font-bold mb-6\">Document Checklist</h3>
+                        <div class=\"space-y-4\">
+                            <label class=\"flex items-start space-x-4 cursor-pointer\">
+                                <input type=\"checkbox\" checked class=\"mt-1 w-5 h-5 rounded border-gray-300 text-papyrusTeal focus:ring-papyrusTeal\">
+                                <div>
+                                    <p class=\"font-bold\">Lohnsteuerbescheinigung</p>
+                                    <p class=\"text-sm text-gray-500\">Your annual tax statement from your employer.</p>
+                                </div>
+                            </label>
+                            <label class=\"flex items-start space-x-4 cursor-pointer\">
+                                <input type=\"checkbox\" class=\"mt-1 w-5 h-5 rounded border-gray-300 text-papyrusTeal focus:ring-papyrusTeal\">
+                                <div>
+                                    <p class=\"font-bold\">Home Office Proof</p>
+                                    <p class=\"text-sm text-gray-500\">Rent contract or utility bills showing your home office area.</p>
+                                </div>
+                            </label>
+                            <label class=\"flex items-start space-x-4 cursor-pointer\">
+                                <input type=\"checkbox\" class=\"mt-1 w-5 h-5 rounded border-gray-300 text-papyrusTeal focus:ring-papyrusTeal\">
+                                <div>
+                                    <p class=\"font-bold\">Professional Equipment Receipts</p>
+                                    <p class=\"text-sm text-gray-500\">Any laptop, monitor, or software purchases over €800.</p>
+                                </div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Explainer & Tips -->
+                <div class=\"space-y-8\">
+                    <!-- Plain Language Explainer -->
+                    <div class=\"bg-deepInk text-white rounded-papyr p-8 shadow-xl\">
+                        <h3 class=\"text-lg font-bold mb-4 flex items-center\">
+                            <svg class=\"w-5 h-5 mr-2 text-papyrusTeal\" fill=\"currentColor\" viewBox=\"0 0 20 20\"><path d=\"M11 3a1 1 0 10-2 0v1a1 1 0 102 0V3zM15.657 5.757a1 1 0 00-1.414-1.414l-.707.707a1 1 0 001.414 1.414l.707-.707zM18 10a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zM5 10a1 1 0 11-2 0 1 1 0 012 0zM8 16v-1a1 1 0 112 0v1a1 1 0 11-2 0zM13.536 14.243a1 1 0 010 1.414l-.707.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM16 18a1 1 0 100-2 1 1 0 000 2z\"></path></svg>
+                            Tax Terminology
+                        </h3>
+                        <div class=\"space-y-6\">
+                            <div>
+                                <p class=\"text-xs font-bold text-papyrusTeal uppercase tracking-widest mb-1\">Steuerbescheid</p>
+                                <p class=\"text-sm text-gray-300\">This is your final \"Tax Bill\" or \"Refund Notice\". Once you receive this, you have exactly <span class=\"text-white font-bold\">30 days</span> to appeal if the numbers look wrong.</p>
+                            </div>
+                            <div>
+                                <p class=\"text-xs font-bold text-papyrusTeal uppercase tracking-widest mb-1\">VAT Advance</p>
+                                <p class=\"text-sm text-gray-300\">As a freelancer, you are a \"collector\" for the government. You send them the VAT you collected from clients, minus the VAT you paid for business expenses.</p>
+                            </div>
+                            <div>
+                                <p class=\"text-xs font-bold text-papyrusTeal uppercase tracking-widest mb-1\">Werbungskosten</p>
+                                <p class=\"text-sm text-gray-300\">Professional expenses. This includes moving costs for your job, your internet bill, and even training courses.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Papyr Pro-Tip -->
+                    <div class=\"bg-white rounded-papyr border border-gray-100 shadow-sm p-8\">
+                        <div class=\"flex items-center space-x-3 mb-4\">
+                            <div class=\"bg-papyrusTeal p-2 rounded-lg\">
+                                <svg class=\"w-5 h-5 text-white\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M13 10V3L4 14h7v7l9-11h-7z\"></path></svg>
+                            </div>
+                            <h3 class=\"font-bold\">Pro-Tip</h3>
+                        </div>
+                        <p class=\"text-sm text-gray-600 leading-relaxed\">
+                            In Germany, if you file your tax return through a professional tax advisor (*Steuerberater*), your deadline is automatically extended to <span class=\"font-bold\">February of the following year</span>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+</html>

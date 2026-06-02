@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Translator Upload Flow - Papyr</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepInk: '#1A2B3C',
+                        papyrusTeal: '#2A9D8F',
+                        cloudGrey: '#F8F9FA',
+                        amberAlert: '#F4A261',
+                        greenSeal: '#2D6A4F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'papyr': '12px',
+                    },
+                    animation: {
+                        'scan': 'scan 3s ease-in-out infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        scan: {
+                            '0%, 100%': { top: '0%' },
+                            '50%': { top: '100%' },
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; scroll-behavior: smooth; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .scanner-line {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, #2A9D8F, transparent);
+            box-shadow: 0 0 15px #2A9D8F;
+            position: absolute;
+            width: 100%;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class=\"text-deepInk\">
+    <!-- Prototype Navigation (Fixed) -->
+    <div class=\"fixed top-4 left-1/2 -translate-x-1/2 z-50 bg-white/80 backdrop-blur-md border border-gray-200 px-6 py-3 rounded-full shadow-2xl flex items-center space-x-8\">
+        <a href=\"#state-1\" class=\"text-xs font-bold uppercase tracking-widest hover:text-papyrusTeal transition\">1. Upload</a>
+        <a href=\"#state-2\" class=\"text-xs font-bold uppercase tracking-widest hover:text-papyrusTeal transition\">2. Processing</a>
+        <a href=\"#state-3\" class=\"text-xs font-bold uppercase tracking-widest hover:text-papyrusTeal transition\">3. Results</a>
+    </div>
+
+    <!-- STATE 1: UPLOAD & PROGRESS -->
+    <section id=\"state-1\" class=\"min-h-screen flex flex-col items-center justify-center p-12 border-b border-gray-200 bg-white\">
+        <div class=\"max-w-3xl w-full text-center mb-12\">
+            <h2 class=\"text-xs font-bold text-papyrusTeal uppercase tracking-[0.3em] mb-4\">State 1: File Selected</h2>
+            <h1 class=\"text-4xl font-bold mb-4\">Ready to translate?</h1>
+            <p class=\"text-gray-500 text-lg\">Your document is being prepared for AI analysis.</p>
+        </div>
+
+        <div class=\"max-w-xl w-full\">
+            <div class=\"bg-cloudGrey border-2 border-papyrusTeal rounded-papyr p-10 relative overflow-hidden shadow-inner\">
+                <div class=\"flex items-center space-x-6 mb-8\">
+                    <div class=\"w-16 h-16 bg-white rounded-lg shadow-sm flex items-center justify-center border border-gray-100\">
+                        <svg class=\"w-8 h-8 text-papyrusTeal\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z\"></path></svg>
+                    </div>
+                    <div class=\"flex-1 text-left\">
+                        <h3 class=\"font-bold\">immigration_notice_berlin.pdf</h3>
+                        <p class=\"text-xs text-gray-400 font-medium uppercase tracking-wider\">1.2 MB &bull; Uploading...</p>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class=\"space-y-4\">
+                    <div class=\"flex justify-between items-end\">
+                        <span class=\"text-xs font-bold text-gray-400 uppercase tracking-widest\">Upload Progress</span>
+                        <span class=\"text-sm font-bold text-papyrusTeal\">75%</span>
+                    </div>
+                    <div class=\"w-full bg-white h-3 rounded-full overflow-hidden border border-gray-100\">
+                        <div class=\"bg-papyrusTeal h-full transition-all duration-500\" style=\"width: 75%\"></div>
+                    </div>
+                </div>
+
+                <!-- Subtle Decorative Background -->
+                <div class=\"absolute -right-10 -bottom-10 opacity-10\">
+                    <svg class=\"w-40 h-40 text-papyrusTeal\" fill=\"currentColor\" viewBox=\"0 0 24 24\"><path d=\"M13 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V9l-7-7z\"></path></svg>
+                </div>
+            </div>
+            
+            <div class=\"mt-12 flex justify-center\">
+                <a href=\"#state-2\" class=\"bg-deepInk text-white px-10 py-4 rounded-xl font-bold hover:scale-105 transition-all shadow-xl flex items-center group\">
+                    Next: AI Analysis
+                    <svg class=\"w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M17 8l4 4m0 0l-4 4m4-4H3\"></path></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATE 2: PROCESSING ANIMATION -->
+    <section id=\"state-2\" class=\"min-h-screen flex flex-col items-center justify-center p-12 border-b border-gray-200 bg-cloudGrey\">
+        <div class=\"max-w-3xl w-full text-center mb-16\">
+            <h2 class=\"text-xs font-bold text-amberAlert uppercase tracking-[0.3em] mb-4\">State 2: AI Processing</h2>
+            <h1 class=\"text-4xl font-bold mb-4\">Papyr is reading...</h1>
+            <p class=\"text-gray-500 text-lg\">Our AI is deciphering the legalese so you don't have to.</p>
+        </div>
+
+        <div class=\"max-w-5xl w-full grid grid-cols-1 md:grid-cols-2 gap-16 items-center\">
+            <!-- The \"Scanning\" Document -->
+            <div class=\"relative flex justify-center\">
+                <div class=\"w-64 h-[350px] bg-white rounded-lg shadow-2xl relative overflow-hidden border border-gray-100 flex flex-col p-6 space-y-4 animate-float\">
+                    <div class=\"scanner-line animate-scan\"></div>
+                    
+                    <!-- Faux Document Content -->
+                    <div class=\"h-4 w-3/4 bg-gray-100 rounded\"></div>
+                    <div class=\"h-4 w-full bg-gray-50 rounded\"></div>
+                    <div class=\"h-4 w-5/6 bg-gray-50 rounded\"></div>
+                    <div class=\"mt-8 h-4 w-1/2 bg-gray-100 rounded\"></div>
+                    <div class=\"h-4 w-full bg-gray-50 rounded\"></div>
+                    <div class=\"h-4 w-full bg-gray-50 rounded\"></div>
+                    <div class=\"h-4 w-3/4 bg-gray-50 rounded\"></div>
+                    <div class=\"mt-8 h-20 w-full bg-gray-50 rounded border-2 border-dashed border-gray-100\"></div>
+                </div>
+                
+                <!-- Floating Tags -->
+                <div class=\"absolute -top-4 -right-4 bg-papyrusTeal text-white text-[10px] font-bold px-3 py-1 rounded-full shadow-lg animate-bounce\">DETECTING: GERMAN</div>
+                <div class=\"absolute top-1/2 -left-12 bg-deepInk text-white text-[10px] font-bold px-3 py-1 rounded-full shadow-lg\">EXTRACTING ENTITIES</div>
+            </div>
+
+            <!-- Steps List -->
+            <div class=\"space-y-6\">
+                <div class=\"flex items-center space-x-4\">
+                    <div class=\"bg-greenSeal text-white rounded-full p-1\">
+                        <svg class=\"w-4 h-4\" fill=\"currentColor\" viewBox=\"0 0 20 20\"><path fill-rule=\"evenodd\" d=\"M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z\" clip-rule=\"evenodd\"></path></svg>
+                    </div>
+                    <span class=\"font-semibold text-deepInk\">Identifying document type...</span>
+                </div>
+                <div class=\"flex items-center space-x-4 animate-pulse\">
+                    <div class=\"w-6 h-6 border-2 border-papyrusTeal border-t-transparent rounded-full animate-spin\"></div>
+                    <span class=\"font-semibold text-papyrusTeal\">Extracting key terms & risks...</span>
+                </div>
+                <div class=\"flex items-center space-x-4 opacity-40\">
+                    <div class=\"w-6 h-6 bg-gray-200 rounded-full\"></div>
+                    <span class=\"font-semibold\">Generating smart checklist...</span>
+                </div>
+                <div class=\"flex items-center space-x-4 opacity-40\">
+                    <div class=\"w-6 h-6 bg-gray-200 rounded-full\"></div>
+                    <span class=\"font-semibold\">Locating administrative deadlines...</span>
+                </div>
+            </div>
+        </div>
+
+        <div class=\"mt-16\">
+            <a href=\"#state-3\" class=\"text-papyrusTeal font-bold hover:underline\">Skip to Results &rarr;</a>
+        </div>
+    </section>
+
+    <!-- STATE 3: RESULTS STATE (POLISHED) -->
+    <section id=\"state-3\" class=\"min-h-screen p-12 bg-white\">
+        <div class=\"max-w-6xl mx-auto\">
+            <div class=\"text-center mb-16\">
+                <h2 class=\"text-xs font-bold text-greenSeal uppercase tracking-[0.3em] mb-4\">State 3: Results Ready</h2>
+                <h1 class=\"text-4xl font-bold\">Your translation is ready.</h1>
+            </div>
+
+            <div class=\"grid grid-cols-1 lg:grid-cols-12 gap-8\">
+                <!-- Sidebar Info (3 cols) -->
+                <div class=\"lg:col-span-3 space-y-6\">
+                    <div class=\"bg-cloudGrey p-6 rounded-papyr border border-gray-100\">
+                        <h4 class=\"text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-4\">Document Score</h4>
+                        <div class=\"flex items-center justify-between mb-2\">
+                            <span class=\"text-sm font-bold\">Complexity</span>
+                            <span class=\"text-xs font-bold text-amberAlert uppercase\">High</span>
+                        </div>
+                        <div class=\"w-full bg-white h-2 rounded-full overflow-hidden\">
+                            <div class=\"bg-amberAlert h-full\" style=\"width: 85%\"></div>
+                        </div>
+                    </div>
+
+                    <div class=\"bg-deepInk text-white p-6 rounded-papyr shadow-xl\">
+                        <h4 class=\"text-[10px] font-bold text-papyrusTeal uppercase tracking-widest mb-4\">Quick Summary</h4>
+                        <p class=\"text-sm text-gray-300 leading-relaxed\">The City of Berlin is requesting proof of health insurance for your visa extension by <strong>June 5th, 2026</strong>.</p>
+                    </div>
+
+                    <button class=\"w-full py-4 bg-white border border-gray-200 rounded-xl font-bold text-sm shadow-sm hover:bg-gray-50 transition\">Download Plain PDF</button>
+                    <button class=\"w-full py-4 bg-papyrusTeal text-white rounded-xl font-bold text-sm shadow-md hover:shadow-lg transition\">Share with Advisor</button>
+                </div>
+
+                <!-- Main Result (9 cols) -->
+                <div class=\"lg:col-span-9\">
+                    <div class=\"border border-gray-200 rounded-2xl overflow-hidden shadow-2xl\">
+                        <!-- Results Header -->
+                        <div class=\"bg-white border-b border-gray-100 p-6 flex justify-between items-center\">
+                            <div class=\"flex items-center space-x-4\">
+                                <div class=\"bg-papyrusTeal/10 p-2 rounded-lg\">
+                                    <svg class=\"w-6 h-6 text-papyrusTeal\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z\"></path></svg>
+                                </div>
+                                <h3 class=\"text-xl font-bold\">Official Notice: Residence Permit</h3>
+                            </div>
+                            <span class=\"text-xs font-bold text-gray-400\">Processed via Papyr AI &bull; 2s</span>
+                        </div>
+
+                        <!-- Side by Side (Stacked on mobile) -->
+                        <div class=\"grid grid-cols-1 md:grid-cols-2\">
+                            <!-- Original Clip -->
+                            <div class=\"bg-gray-50 p-8 border-r border-gray-100\">
+                                <h4 class=\"text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-6\">Original Snippet</h4>
+                                <div class=\"bg-white p-6 rounded-lg shadow-sm font-serif text-[10px] leading-relaxed text-gray-400 blur-[0.5px]\">
+                                    <p class=\"mb-4 font-bold text-gray-600\">Betreff: Verlängerung Ihres Aufenthaltstitels gemäß § 18b Abs. 1 AufenthG</p>
+                                    <p class=\"mb-4\">...nach Prüfung Ihrer Unterlagen teilen wir Ihnen mit, dass die Geltungsdauer Ihres derzeitigen Aufenthaltstitels in Kürze abläuft. Zur Bearbeitung Ihres Verlängerungsantrags sind gemäß der geltenden Rechtslage weitere Nachweise über den Fortbestand Ihres Krankenversicherungsschutzes erforderlich...</p>
+                                    <div class=\"bg-amberAlert/20 p-1 border-l-2 border-amberAlert\">...Sollten diese Unterlagen nicht bis zum 05.06.2026 eingereicht werden...</div>
+                                </div>
+                            </div>
+                            <!-- Plain Explanation -->
+                            <div class=\"bg-white p-8\">
+                                <h4 class=\"text-[10px] font-bold text-papyrusTeal uppercase tracking-widest mb-6\">Plain Language Insight</h4>
+                                <div class=\"space-y-6\">
+                                    <div>
+                                        <h5 class=\"font-bold text-lg mb-2\">What's the catch?</h5>
+                                        <p class=\"text-sm text-gray-600 leading-relaxed\">They found everything else okay, but your health insurance proof is missing or expired. You must provide a <strong>Mitgliedsbescheinigung</strong> (membership certificate).</p>
+                                    </div>
+                                    <div>
+                                        <h5 class=\"font-bold text-lg mb-2 text-amberAlert\">The Deadline</h5>
+                                        <p class=\"text-sm text-gray-600 leading-relaxed\">Submit by <span class=\"font-bold\">June 5, 2026</span>. If you miss this, they could stop your permission to work.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Full Actions Bar -->
+                        <div class=\"bg-gray-50 border-t border-gray-100 p-8\">
+                            <h4 class=\"text-[10px] font-bold text-gray-400 uppercase tracking-widest mb-6\">Next Steps Checklist</h4>
+                            <div class=\"grid grid-cols-1 md:grid-cols-2 gap-4\">
+                                <div class=\"bg-white p-4 rounded-xl border border-gray-200 flex items-center space-x-4 shadow-sm\">
+                                    <input type=\"checkbox\" class=\"w-5 h-5 rounded border-gray-300 text-papyrusTeal focus:ring-papyrusTeal\">
+                                    <span class=\"text-sm font-medium\">Download Insurance Certificate</span>
+                                </div>
+                                <div class=\"bg-white p-4 rounded-xl border border-gray-200 flex items-center space-x-4 shadow-sm opacity-50\">
+                                    <input type=\"checkbox\" class=\"w-5 h-5 rounded border-gray-300 text-papyrusTeal focus:ring-papyrusTeal\">
+                                    <span class=\"text-sm font-medium\">Upload to Berlin.de Portal</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class=\"mt-20 text-center text-gray-400\">
+            <p class=\"text-xs font-medium uppercase tracking-[0.2em]\">End of Prototype Flow</p>
+        </div>
+    </section>
+
+    <!-- Simple Hover Switcher (Bottom Right) -->
+    <div class=\"fixed bottom-8 right-8 flex flex-col space-y-2\">
+        <button onclick=\"window.scrollTo(0, 0)\" class=\"w-12 h-12 bg-deepInk text-white rounded-full flex items-center justify-center shadow-2xl hover:bg-papyrusTeal transition-all\">
+            <svg class=\"w-6 h-6\" fill=\"none\" stroke=\"currentColor\" viewBox=\"0 0 24 24\"><path stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"2\" d=\"M5 10l7-7m0 0l7 7m-7-7v18\"></path></svg>
+        </button>
+    </div>
+</body>
+</html>

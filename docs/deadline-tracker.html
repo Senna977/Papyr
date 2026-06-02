@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Papyr Deadline Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        deepInk: '#1A2B3C',
+                        papyrusTeal: '#2A9D8F',
+                        cloudGrey: '#F8F9FA',
+                        amberAlert: '#F4A261',
+                        greenSeal: '#2D6A4F',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Montserrat', 'sans-serif'],
+                    },
+                    borderRadius: {
+                        'papyr': '12px',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #F8F9FA; color: #1A2B3C; }
+        h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+        .nav-link.active { border-bottom: 2px solid #2A9D8F; color: #2A9D8F; font-weight: 600; }
+    </style>
+</head>
+<body class="min-h-screen">
+    <nav class="bg-white border-b border-gray-200 sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <span class="text-2xl font-bold text-deepInk tracking-tight font-display">Papyr</span>
+                    </div>
+                    <div class="hidden sm:ml-8 sm:flex sm:space-x-8 h-full">
+                        <a href="dashboard.html" class="nav-link inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-700">Dashboard</a>
+                        <a href="upload.html" class="nav-link inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-700">Upload</a>
+                        <a href="deadline-tracker.html" class="nav-link active inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-900">Deadlines</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main class="max-w-7xl mx-auto py-8 px-4 sm:px-6 lg:px-8">
+        <section id="deadlines" class="mb-16">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-2xl font-bold text-deepInk">Full Compliance Calendar</h2>
+                <div class="flex bg-white border border-gray-200 rounded-lg p-1">
+                    <button class="px-4 py-1 text-sm font-medium bg-gray-100 rounded-md">List View</button>
+                    <button class="px-4 py-1 text-sm font-medium text-gray-500 hover:text-gray-700">Calendar View</button>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-papyr shadow-sm border border-gray-100 overflow-hidden">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Deadline</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Document / Task</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Category</th>
+                            <th scope="col" class="px-6 py-3 text-left text-xs font-bold text-gray-500 uppercase tracking-wider">Status</th>
+                            <th scope="col" class="px-6 py-3 text-right text-xs font-bold text-gray-500 uppercase tracking-wider">Action</th>
+                        </tr>
+                    </thead>
+                    <tbody class="bg-white divide-y divide-gray-200">
+                        <!-- Urgent -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 rounded-full bg-amberAlert mr-3"></div>
+                                    <span class="text-sm font-semibold text-deepInk">June 05, 2026</span>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-gray-900 font-medium">Health Insurance Proof</div>
+                                <div class="text-xs text-gray-500">Immigration Office Request</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="px-2 py-1 text-[10px] font-bold bg-blue-100 text-blue-700 rounded-full">VISA</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="text-xs text-amber-600 font-semibold">Missing Info</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="explanation.html" class="text-papyrusTeal hover:text-opacity-80">Upload &rarr;</a>
+                            </td>
+                        </tr>
+                        <!-- Normal -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 rounded-full bg-gray-300 mr-3"></div>
+                                    <span class="text-sm font-medium text-gray-600">June 15, 2026</span>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-gray-900 font-medium">Quarterly VAT Filing</div>
+                                <div class="text-xs text-gray-500">Tax Office (Finanzamt)</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="px-2 py-1 text-[10px] font-bold bg-green-100 text-green-700 rounded-full">TAXES</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="text-xs text-gray-500 font-medium">Upcoming</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#" class="text-papyrusTeal hover:text-opacity-80">Prepare &rarr;</a>
+                            </td>
+                        </tr>
+                        <!-- Far away -->
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="flex items-center">
+                                    <div class="w-2 h-2 rounded-full bg-gray-300 mr-3"></div>
+                                    <span class="text-sm font-medium text-gray-600">Sept 30, 2026</span>
+                                </div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <div class="text-sm text-gray-900 font-medium">Passport Expiration Check</div>
+                                <div class="text-xs text-gray-500">Personal Compliance</div>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="px-2 py-1 text-[10px] font-bold bg-purple-100 text-purple-700 rounded-full">ID</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap">
+                                <span class="text-xs text-gray-500 font-medium">Automated Check</span>
+                            </td>
+                            <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
+                                <a href="#" class="text-papyrusTeal hover:text-opacity-80">Details &rarr;</a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-20 border-t border-gray-200 py-12 text-center">
+        <p class="text-gray-400 text-sm">&copy; 2026 Papyr AI Document Services. All rights reserved.</p>
+    </footer>
+</body>
+</html>
